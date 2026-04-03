@@ -1,0 +1,33 @@
+# Dependencies for both IA générative and IA prédictive tracks
+
+# Common
+python-dotenv
+pydantic
+pydantic-settings
+
+# IA Prédictive
+pandas
+scikit-learn
+matplotlib
+geopandas
+shapely
+xgboost
+statsmodels
+umap-learn
+imbalanced-learn
+shap
+dowhy
+geodatasets
+
+# IA Générative
+langchain
+langchain-mistralai
+langchain-huggingface
+langchain-community
+langchainhub
+faiss-cpu
+sentence-transformers
+wikipedia
+pydub
+pillow
+rich
